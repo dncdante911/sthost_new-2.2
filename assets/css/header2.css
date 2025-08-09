@@ -1,0 +1,105 @@
+/* ==========================================================================
+   StormHosting UA - Header Enhancements
+   ========================================================================== */
+
+/* Top Bar Styling */
+.top-bar {
+    background: linear-gradient(90deg, var(--primary-dark), var(--primary-color));
+    color: white;
+    font-size: var(--font-size-sm);
+    padding: var(--spacing-sm) 0;
+    box-shadow: var(--shadow-sm);
+    transition: all var(--transition-normal);
+}
+
+.top-bar .contact-item svg {
+    color: var(--primary-light);
+    transition: color var(--transition-fast), transform var(--transition-fast);
+}
+
+.top-bar .contact-item:hover svg {
+    color: white;
+    transform: scale(1.15);
+}
+
+.top-bar .contact-item a {
+    color: white;
+    transition: color var(--transition-fast);
+}
+
+.top-bar .contact-item a:hover {
+    color: var(--primary-light);
+}
+
+/* Language & Auth Buttons */
+.language-switcher .btn,
+.auth-links .btn {
+    transition: all var(--transition-fast);
+}
+
+.language-switcher .btn:hover {
+    background-color: rgba(255,255,255,0.15);
+}
+
+.auth-links .btn-outline-light:hover {
+    background: white;
+    color: var(--primary-color);
+}
+
+/* Navbar Enhancements */
+.navbar {
+    transition: all var(--transition-normal);
+}
+
+.navbar.scrolled {
+    box-shadow: var(--shadow-md);
+}
+
+/* Dropdown Animation */
+.navbar .dropdown-menu {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.25s ease;
+    visibility: hidden;
+    display: block;
+}
+
+.navbar .dropdown:hover .dropdown-menu {
+    opacity: 1;
+    transform: translateY(0);
+    visibility: visible;
+}
+
+/* Active Link Indicator */
+.navbar-nav .nav-link.active {
+    font-weight: var(--font-weight-bold);
+    color: var(--primary-color) !important;
+}
+
+/* Dropdown Items Hover */
+.dropdown-menu .dropdown-item {
+    transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.dropdown-menu .dropdown-item:hover {
+    background-color: var(--primary-light);
+    color: white;
+}
+
+/* Mobile Menu Styling */
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        background: white;
+        padding: var(--spacing-md);
+        border-radius: var(--border-radius-lg);
+        box-shadow: var(--shadow-md);
+    }
+    .navbar .dropdown-menu {
+        position: relative;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        box-shadow: none;
+        padding-left: 1rem;
+    }
+}
